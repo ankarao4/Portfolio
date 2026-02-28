@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <path d="M50 5 L90 25 L90 55 Q90 80 50 95 Q10 80 10 55 L10 25 Z" fill="url(#g)" opacity="0.9"/>
+  <path d="M50 18 L79 33 L79 55 Q79 73 50 84 Q21 73 21 55 L21 33 Z" fill="none" stroke="#fff" stroke-width="2" opacity="0.5"/>
+  <text x="50" y="60" text-anchor="middle" font-size="26" font-weight="bold" fill="white" font-family="Arial">GA</text>
+</svg>
